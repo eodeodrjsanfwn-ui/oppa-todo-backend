@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>할일 맵 | Today Plan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>📋 Today Plan</h1>
+      <p class="subtitle">할일을 추가하고 관리하세요</p>
+    </header>
+
+    <section class="add-task">
+      <input 
+        type="text" 
+        id="taskInput" 
+        placeholder="새 할일을 입력하세요..." 
+        autocomplete="off"
+      >
+      <button id="addBtn" class="btn btn-primary">추가</button>
+    </section>
+
+    <section class="filter-tabs">
+      <button class="filter-btn active" data-filter="all">전체</button>
+      <button class="filter-btn" data-filter="active">진행중</button>
+      <button class="filter-btn" data-filter="completed">완료</button>
+    </section>
+
+    <ul id="taskList" class="task-list"></ul>
+
+    <footer class="footer">
+      <span id="taskCount">0개의 할일</span>
+      <button id="refreshBtn" class="btn btn-secondary btn-sm" title="목록 새로고침">🔄 새로고침</button>
+    </footer>
+  </div>
+
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <h2>할일 수정</h2>
+      <input type="text" id="editInput" placeholder="수정할 내용을 입력하세요">
+      <div class="modal-actions">
+        <button id="cancelEdit" class="btn btn-secondary">취소</button>
+        <button id="saveEdit" class="btn btn-primary">저장</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
