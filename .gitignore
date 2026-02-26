@@ -1,13 +1,3 @@
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-
-# OS
+.vscode/
 .DS_Store
-Thumbs.db
-
-# IDE
-.vscode/settings.json
+*.log
